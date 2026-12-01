@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.media3.ui.PlayerView android:id="@id/player_view" android:layout_width="fill_parent" android:layout_height="fill_parent" app:resize_mode="fit" app:show_buffering="always" app:use_controller="false" />
+    <com.srizwan.video.ui.GlassControls android:id="@id/controls" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.srizwan.video.ui.VectorText android:layout_gravity="start|center|top" android:id="@id/title_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|center|top" android:orientation="horizontal" android:id="@id/chip_row" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12.0dip">
+        <ImageView android:id="@id/share_button" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="40.0dip" android:contentDescription="@string/vp_cd_share" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/float_button" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="40.0dip" android:contentDescription="@string/vp_cd_float" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/background_button" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="40.0dip" android:contentDescription="@string/vp_cd_background" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/quality_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="40.0dip" android:contentDescription="@string/vp_cd_quality" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/speed_button" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="40.0dip" android:contentDescription="@string/vp_cd_speed" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="start|center" android:id="@id/seek_hint_left" android:padding="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="56.0dip" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/seek_hint_right" android:padding="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="56.0dip" />
+    <ImageView android:layout_gravity="center|top" android:id="@id/gesture_hint" android:padding="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="start|bottom|center" android:orientation="horizontal" android:id="@id/resume_box" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="96.0dip" android:paddingStart="14.0dip" android:paddingEnd="4.0dip" android:layout_marginStart="16.0dip">
+        <ImageView android:id="@id/resume_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/resume_restart" android:padding="10.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/vp_cd_restart" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/fetch_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateTint="@color/vp_accent" style="?android:progressBarStyleLarge" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/error_box" android:padding="24.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/error_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/retry_button" android:padding="16.0dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="16.0dip" android:contentDescription="@string/vp_cd_retry" />
+    </LinearLayout>
+</FrameLayout>

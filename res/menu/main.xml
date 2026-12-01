@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_search" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_apps_view_list" android:id="@id/action_view" android:orderInCategory="1" android:title="@string/pref_apps_view" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:orderInCategory="2" android:title="@string/pref_app_sort_title" app:showAsAction="always" />
+    <item android:id="@id/action_about" android:orderInCategory="3" android:title="@string/jl_about" app:showAsAction="never" />
+    <item android:id="@id/action_settings" android:orderInCategory="4" android:title="@string/action_settings" app:showAsAction="never" />
+    <item android:id="@id/action_profiles" android:orderInCategory="5" android:title="@string/profiles" app:showAsAction="never" />
+    <item android:id="@id/action_help" android:orderInCategory="6" android:title="@string/help" app:showAsAction="never" />
+    <item android:id="@id/action_save_log" android:orderInCategory="8" android:title="@string/save_log" app:showAsAction="never" />
+    <item android:id="@id/action_exit_app" android:orderInCategory="9" android:title="@string/jl_exit" app:showAsAction="never" />
+</menu>

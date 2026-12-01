@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/input_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="@integer/tui_input_group_weightsum" android:layout_alignParentTop="true">
+        <TextView android:id="@id/prefix_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <EditText android:id="@id/input_view" android:background="@null" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:singleLine="true" android:layout_weight="@integer/tui_input_view_weight" android:imeOptions="actionGo|flagNoFullscreen" android:textCursorDrawable="@drawable/tui_cursor" />
+        <ImageButton android:id="@id/submit_tv" android:background="@null" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/tui_ic_enter" android:layout_weight="@integer/tui_enter_view_weight" />
+    </LinearLayout>
+    <TextView android:gravity="bottom" android:id="@id/output_view" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scrollHorizontally="false" android:layout_below="@id/input_group" android:textIsSelectable="true" />
+    <EditText android:id="@id/file_view" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/output_view" android:inputType="textFilter|textMultiLine" android:isScrollContainer="true" android:textCursorDrawable="@drawable/tui_cursor" />
+</RelativeLayout>

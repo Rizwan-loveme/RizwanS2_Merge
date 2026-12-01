@@ -1,0 +1,106 @@
+.class Landroidx/media3/ui/PlayerControlViewLayoutManager$5;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "PlayerControlViewLayoutManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/media3/ui/PlayerControlViewLayoutManager;-><init>(Landroidx/media3/ui/PlayerControlView;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+.field final synthetic val$playerControlView:Landroidx/media3/ui/PlayerControlView;
+
+
+# direct methods
+.method constructor <init>(Landroidx/media3/ui/PlayerControlViewLayoutManager;Landroidx/media3/ui/PlayerControlView;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            null,
+            null
+        }
+    .end annotation
+
+    .line 266
+    iput-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    iput-object p2, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->val$playerControlView:Landroidx/media3/ui/PlayerControlView;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .registers 3
+
+    .line 274
+    iget-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    const/4 v0, 0x2
+
+    # invokes: Landroidx/media3/ui/PlayerControlViewLayoutManager;->setUxState(I)V
+    invoke-static {p1, v0}, Landroidx/media3/ui/PlayerControlViewLayoutManager;->access$600(Landroidx/media3/ui/PlayerControlViewLayoutManager;I)V
+
+    .line 275
+    iget-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    # getter for: Landroidx/media3/ui/PlayerControlViewLayoutManager;->needToShowBars:Z
+    invoke-static {p1}, Landroidx/media3/ui/PlayerControlViewLayoutManager;->access$700(Landroidx/media3/ui/PlayerControlViewLayoutManager;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1f
+
+    .line 276
+    iget-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->val$playerControlView:Landroidx/media3/ui/PlayerControlView;
+
+    iget-object v0, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    # getter for: Landroidx/media3/ui/PlayerControlViewLayoutManager;->showAllBarsRunnable:Ljava/lang/Runnable;
+    invoke-static {v0}, Landroidx/media3/ui/PlayerControlViewLayoutManager;->access$800(Landroidx/media3/ui/PlayerControlViewLayoutManager;)Ljava/lang/Runnable;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroidx/media3/ui/PlayerControlView;->post(Ljava/lang/Runnable;)Z
+
+    .line 277
+    iget-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    const/4 v0, 0x0
+
+    # setter for: Landroidx/media3/ui/PlayerControlViewLayoutManager;->needToShowBars:Z
+    invoke-static {p1, v0}, Landroidx/media3/ui/PlayerControlViewLayoutManager;->access$702(Landroidx/media3/ui/PlayerControlViewLayoutManager;Z)Z
+
+    :cond_1f
+    return-void
+.end method
+
+.method public onAnimationStart(Landroid/animation/Animator;)V
+    .registers 3
+
+    .line 269
+    iget-object p1, p0, Landroidx/media3/ui/PlayerControlViewLayoutManager$5;->this$0:Landroidx/media3/ui/PlayerControlViewLayoutManager;
+
+    const/4 v0, 0x3
+
+    # invokes: Landroidx/media3/ui/PlayerControlViewLayoutManager;->setUxState(I)V
+    invoke-static {p1, v0}, Landroidx/media3/ui/PlayerControlViewLayoutManager;->access$600(Landroidx/media3/ui/PlayerControlViewLayoutManager;I)V
+
+    return-void
+.end method

@@ -1,0 +1,179 @@
+.class final Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "ExposedDropdownMenu.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/material3/ExposedDropdownMenuKt;->ExposedDropdownMenuBox(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Landroidx/compose/ui/layout/LayoutCoordinates;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\n\u00a2\u0006\u0002\u0008\u0004"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "it",
+        "Landroidx/compose/ui/layout/LayoutCoordinates;",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $anchorCoordinates$delegate:Landroidx/compose/runtime/MutableState;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/runtime/MutableState<",
+            "Landroidx/compose/ui/layout/LayoutCoordinates;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic $anchorWidth$delegate:Landroidx/compose/runtime/MutableIntState;
+
+.field final synthetic $menuMaxHeight$delegate:Landroidx/compose/runtime/MutableIntState;
+
+.field final synthetic $verticalMargin:I
+
+.field final synthetic $windowBoundsCalculator:Landroidx/compose/material3/WindowBoundsCalculator;
+
+
+# direct methods
+.method constructor <init>(Landroidx/compose/material3/WindowBoundsCalculator;ILandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableIntState;Landroidx/compose/runtime/MutableIntState;)V
+    .registers 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/material3/WindowBoundsCalculator;",
+            "I",
+            "Landroidx/compose/runtime/MutableState<",
+            "Landroidx/compose/ui/layout/LayoutCoordinates;",
+            ">;",
+            "Landroidx/compose/runtime/MutableIntState;",
+            "Landroidx/compose/runtime/MutableIntState;",
+            ")V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$windowBoundsCalculator:Landroidx/compose/material3/WindowBoundsCalculator;
+
+    iput p2, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$verticalMargin:I
+
+    iput-object p3, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$anchorCoordinates$delegate:Landroidx/compose/runtime/MutableState;
+
+    iput-object p4, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$anchorWidth$delegate:Landroidx/compose/runtime/MutableIntState;
+
+    iput-object p5, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$menuMaxHeight$delegate:Landroidx/compose/runtime/MutableIntState;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    .line 207
+    check-cast p1, Landroidx/compose/ui/layout/LayoutCoordinates;
+
+    invoke-virtual {p0, p1}, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->invoke(Landroidx/compose/ui/layout/LayoutCoordinates;)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Landroidx/compose/ui/layout/LayoutCoordinates;)V
+    .registers 5
+
+    .line 208
+    iget-object v0, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$anchorCoordinates$delegate:Landroidx/compose/runtime/MutableState;
+
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->ExposedDropdownMenuBox$lambda$3(Landroidx/compose/runtime/MutableState;Landroidx/compose/ui/layout/LayoutCoordinates;)V
+    invoke-static {v0, p1}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$ExposedDropdownMenuBox$lambda$3(Landroidx/compose/runtime/MutableState;Landroidx/compose/ui/layout/LayoutCoordinates;)V
+
+    .line 209
+    iget-object v0, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$anchorWidth$delegate:Landroidx/compose/runtime/MutableIntState;
+
+    invoke-interface {p1}, Landroidx/compose/ui/layout/LayoutCoordinates;->getSize-YbymL2g()J
+
+    move-result-wide v1
+
+    invoke-static {v1, v2}, Landroidx/compose/ui/unit/IntSize;->getWidth-impl(J)I
+
+    move-result p1
+
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->ExposedDropdownMenuBox$lambda$6(Landroidx/compose/runtime/MutableIntState;I)V
+    invoke-static {v0, p1}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$ExposedDropdownMenuBox$lambda$6(Landroidx/compose/runtime/MutableIntState;I)V
+
+    .line 210
+    iget-object p1, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$menuMaxHeight$delegate:Landroidx/compose/runtime/MutableIntState;
+
+    .line 212
+    iget-object v0, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$windowBoundsCalculator:Landroidx/compose/material3/WindowBoundsCalculator;
+
+    invoke-virtual {v0}, Landroidx/compose/material3/WindowBoundsCalculator;->getVisibleWindowBounds()Landroidx/compose/ui/unit/IntRect;
+
+    move-result-object v0
+
+    .line 213
+    iget-object v1, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$anchorCoordinates$delegate:Landroidx/compose/runtime/MutableState;
+
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->ExposedDropdownMenuBox$lambda$2(Landroidx/compose/runtime/MutableState;)Landroidx/compose/ui/layout/LayoutCoordinates;
+    invoke-static {v1}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$ExposedDropdownMenuBox$lambda$2(Landroidx/compose/runtime/MutableState;)Landroidx/compose/ui/layout/LayoutCoordinates;
+
+    move-result-object v1
+
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->getAnchorBounds(Landroidx/compose/ui/layout/LayoutCoordinates;)Landroidx/compose/ui/geometry/Rect;
+    invoke-static {v1}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$getAnchorBounds(Landroidx/compose/ui/layout/LayoutCoordinates;)Landroidx/compose/ui/geometry/Rect;
+
+    move-result-object v1
+
+    .line 214
+    iget v2, p0, Landroidx/compose/material3/ExposedDropdownMenuKt$ExposedDropdownMenuBox$1$1;->$verticalMargin:I
+
+    .line 211
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->calculateMaxHeight(Landroidx/compose/ui/unit/IntRect;Landroidx/compose/ui/geometry/Rect;I)I
+    invoke-static {v0, v1, v2}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$calculateMaxHeight(Landroidx/compose/ui/unit/IntRect;Landroidx/compose/ui/geometry/Rect;I)I
+
+    move-result v0
+
+    .line 210
+    # invokes: Landroidx/compose/material3/ExposedDropdownMenuKt;->ExposedDropdownMenuBox$lambda$9(Landroidx/compose/runtime/MutableIntState;I)V
+    invoke-static {p1, v0}, Landroidx/compose/material3/ExposedDropdownMenuKt;->access$ExposedDropdownMenuBox$lambda$9(Landroidx/compose/runtime/MutableIntState;I)V
+
+    return-void
+.end method

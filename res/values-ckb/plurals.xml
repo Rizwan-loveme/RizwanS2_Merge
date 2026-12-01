@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="sl_item_count">
+        <item quantity="other">%d بابەتە</item>
+        <item quantity="one">بابەتی %d</item>
+    </plurals>
+</resources>

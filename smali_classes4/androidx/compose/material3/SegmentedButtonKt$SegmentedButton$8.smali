@@ -1,0 +1,149 @@
+.class final Landroidx/compose/material3/SegmentedButtonKt$SegmentedButton$8;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SegmentedButton.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/material3/SegmentedButtonKt;->SegmentedButton(Landroidx/compose/material3/MultiChoiceSegmentedButtonRowScope;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/SegmentedButtonColors;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Landroidx/compose/runtime/Composer;",
+        "Ljava/lang/Integer;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $checked:Z
+
+
+# direct methods
+.method constructor <init>(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Landroidx/compose/material3/SegmentedButtonKt$SegmentedButton$8;->$checked:Z
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    .line 265
+    check-cast p1, Landroidx/compose/runtime/Composer;
+
+    check-cast p2, Ljava/lang/Number;
+
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroidx/compose/material3/SegmentedButtonKt$SegmentedButton$8;->invoke(Landroidx/compose/runtime/Composer;I)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Landroidx/compose/runtime/Composer;I)V
+    .registers 13
+
+    const-string v0, "C264@12525L13:SegmentedButton.kt#uh7d8r"
+
+    invoke-static {p1, v0}, Landroidx/compose/runtime/ComposerKt;->sourceInformation(Landroidx/compose/runtime/Composer;Ljava/lang/String;)V
+
+    and-int/lit8 v0, p2, 0x3
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_15
+
+    .line 265
+    invoke-interface {p1}, Landroidx/compose/runtime/Composer;->getSkipping()Z
+
+    move-result v0
+
+    if-nez v0, :cond_11
+
+    goto :goto_15
+
+    :cond_11
+    invoke-interface {p1}, Landroidx/compose/runtime/Composer;->skipToGroupEnd()V
+
+    return-void
+
+    :cond_15
+    :goto_15
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_25
+
+    const/4 v0, -0x1
+
+    const-string/jumbo v1, "androidx.compose.material3.SegmentedButton.<anonymous> (SegmentedButton.kt:264)"
+
+    const v2, 0x39d7da22
+
+    invoke-static {v2, p2, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_25
+    sget-object v3, Landroidx/compose/material3/SegmentedButtonDefaults;->INSTANCE:Landroidx/compose/material3/SegmentedButtonDefaults;
+
+    iget-boolean v4, p0, Landroidx/compose/material3/SegmentedButtonKt$SegmentedButton$8;->$checked:Z
+
+    const/16 v8, 0xc00
+
+    const/4 v9, 0x6
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v7, p1
+
+    invoke-virtual/range {v3 .. v9}, Landroidx/compose/material3/SegmentedButtonDefaults;->Icon(ZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3b
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_3b
+    return-void
+.end method

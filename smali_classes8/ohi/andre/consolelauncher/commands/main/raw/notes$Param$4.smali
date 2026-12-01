@@ -1,0 +1,78 @@
+.class final enum Lohi/andre/consolelauncher/commands/main/raw/notes$Param$4;
+.super Lohi/andre/consolelauncher/commands/main/raw/notes$Param;
+.source "notes.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lohi/andre/consolelauncher/commands/main/raw/notes$Param;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4010
+    name = null
+.end annotation
+
+
+# direct methods
+.method private constructor <init>(Ljava/lang/String;I)V
+    .registers 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000
+        }
+        names = {
+            null,
+            null
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    .line 70
+    invoke-direct {p0, p1, p2, v0}, Lohi/andre/consolelauncher/commands/main/raw/notes$Param;-><init>(Ljava/lang/String;ILohi/andre/consolelauncher/commands/main/raw/notes-IA;)V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Ljava/lang/String;ILohi/andre/consolelauncher/commands/main/raw/notes-IA;)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2}, Lohi/andre/consolelauncher/commands/main/raw/notes$Param$4;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public exec(Lohi/andre/consolelauncher/commands/ExecutePack;)Ljava/lang/String;
+    .registers 5
+
+    .line 73
+    new-instance v0, Landroid/content/Intent;
+
+    sget-object v1, Lohi/andre/consolelauncher/managers/NotesManager;->ACTION_LS:Ljava/lang/String;
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 74
+    sget-object v1, Lohi/andre/consolelauncher/managers/NotesManager;->BROADCAST_COUNT:Ljava/lang/String;
+
+    sget v2, Lohi/andre/consolelauncher/managers/NotesManager;->broadcastCount:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    .line 76
+    iget-object p1, p1, Lohi/andre/consolelauncher/commands/ExecutePack;->context:Landroid/content/Context;
+
+    invoke-static {p1}, Landroidx/localbroadcastmanager/content/LocalBroadcastManager;->getInstance(Landroid/content/Context;)Landroidx/localbroadcastmanager/content/LocalBroadcastManager;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Landroidx/localbroadcastmanager/content/LocalBroadcastManager;->sendBroadcast(Landroid/content/Intent;)Z
+
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

@@ -1,0 +1,174 @@
+.class public final Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;
+.super Ljava/lang/Object;
+.source "Lazy.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/camera/camera2/pipe/core/LazyKt;->lazyOrEmptySet(Ljava/lang/String;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/util/Set<",
+        "+TT;>;>;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nLazy.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Lazy.kt\nandroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$1\n+ 2 Lazy.kt\nandroidx/camera/camera2/pipe/core/LazyKt\n+ 3 Debug.kt\nandroidx/camera/camera2/pipe/core/Debug\n+ 4 Log.kt\nandroidx/camera/camera2/pipe/core/Log\n*L\n1#1,87:1\n63#2:88\n48#3,2:89\n71#3,4:91\n50#3,3:95\n78#3,4:98\n75#4,2:102\n*S KotlinDebug\n*F\n+ 1 Lazy.kt\nandroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$1\n*L\n53#1:89,2\n53#1:91,4\n53#1:95,3\n53#1:98,4\n55#1:102,2\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0xb0
+.end annotation
+
+
+# instance fields
+.field final synthetic $block:Lkotlin/jvm/functions/Function0;
+
+.field final synthetic $blockName$inlined:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/Function0;Ljava/lang/String;)V
+    .registers 3
+
+    iput-object p1, p0, Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;->$block:Lkotlin/jvm/functions/Function0;
+
+    iput-object p2, p0, Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;->$blockName$inlined:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .registers 2
+
+    .line 50
+    invoke-virtual {p0}, Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;->invoke()Ljava/util/Set;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invoke()Ljava/util/Set;
+    .registers 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Set<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 88
+    iget-object v0, p0, Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;->$blockName$inlined:Ljava/lang/String;
+
+    .line 53
+    :try_start_2
+    sget-object v1, Landroidx/camera/camera2/pipe/core/Debug;->INSTANCE:Landroidx/camera/camera2/pipe/core/Debug;
+
+    iget-object v1, p0, Landroidx/camera/camera2/pipe/core/LazyKt$lazyOrEmptySet$$inlined$lazyOrEmptySet$1;->$block:Lkotlin/jvm/functions/Function0;
+    :try_end_6
+    .catchall {:try_start_2 .. :try_end_6} :catchall_1e
+
+    .line 92
+    :try_start_6
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    .line 53
+    invoke-interface {v1}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Set;
+
+    if-nez v1, :cond_15
+
+    invoke-static {}, Lkotlin/collections/SetsKt;->emptySet()Ljava/util/Set;
+
+    move-result-object v1
+    :try_end_15
+    .catchall {:try_start_6 .. :try_end_15} :catchall_19
+
+    .line 99
+    :cond_15
+    :try_start_15
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    return-object v1
+
+    :catchall_19
+    move-exception v1
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    .line 101
+    throw v1
+    :try_end_1e
+    .catchall {:try_start_15 .. :try_end_1e} :catchall_1e
+
+    :catchall_1e
+    move-exception v1
+
+    .line 55
+    sget-object v2, Landroidx/camera/camera2/pipe/core/Log;->INSTANCE:Landroidx/camera/camera2/pipe/core/Log;
+
+    .line 102
+    invoke-virtual {v2}, Landroidx/camera/camera2/pipe/core/Log;->getWARN_LOGGABLE()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3f
+
+    .line 55
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "Failed to get "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "! Caching {} and ignoring exception."
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 102
+    const-string v2, "CXCP"
+
+    invoke-static {v2, v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 56
+    :cond_3f
+    invoke-static {}, Lkotlin/collections/SetsKt;->emptySet()Ljava/util/Set;
+
+    move-result-object v0
+
+    return-object v0
+.end method
