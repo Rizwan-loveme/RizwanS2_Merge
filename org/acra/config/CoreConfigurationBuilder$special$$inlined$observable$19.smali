@@ -1,0 +1,116 @@
+.class public final Lorg/acra/config/CoreConfigurationBuilder$special$$inlined$observable$19;
+.super Lkotlin/properties/ObservableProperty;
+.source "Delegates.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/acra/config/CoreConfigurationBuilder;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/properties/ObservableProperty<",
+        "Ljava/lang/Class<",
+        "+",
+        "Lorg/acra/config/RetryPolicy;",
+        ">;>;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nDelegates.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Delegates.kt\nkotlin/properties/Delegates$observable$1\n+ 2 CoreConfigurationDsl.kt\norg/acra/config/CoreConfigurationBuilder\n*L\n1#1,73:1\n136#2:74\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0019\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0004*\u0001\u0000\u0008\n\u0018\u00002\u0008\u0012\u0004\u0012\u00028\u00000\u0001J+\u0010\u0002\u001a\u00020\u00032\n\u0010\u0004\u001a\u0006\u0012\u0002\u0008\u00030\u00052\u0006\u0010\u0006\u001a\u00028\u00002\u0006\u0010\u0007\u001a\u00028\u0000H\u0094\u0080\u0004\u00a2\u0006\u0002\u0010\u0008\u00a8\u0006\t\u00b8\u0006\u0000"
+    }
+    d2 = {
+        "kotlin/properties/Delegates$observable$1",
+        "Lkotlin/properties/ObservableProperty;",
+        "afterChange",
+        "",
+        "property",
+        "Lkotlin/reflect/KProperty;",
+        "oldValue",
+        "newValue",
+        "(Lkotlin/reflect/KProperty;Ljava/lang/Object;Ljava/lang/Object;)V",
+        "kotlin-stdlib"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/acra/config/CoreConfigurationBuilder;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;Lorg/acra/config/CoreConfigurationBuilder;)V
+    .registers 3
+
+    iput-object p2, p0, Lorg/acra/config/CoreConfigurationBuilder$special$$inlined$observable$19;->this$0:Lorg/acra/config/CoreConfigurationBuilder;
+
+    .line 33
+    invoke-direct {p0, p1}, Lkotlin/properties/ObservableProperty;-><init>(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected afterChange(Lkotlin/reflect/KProperty;Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/reflect/KProperty<",
+            "*>;",
+            "Ljava/lang/Class<",
+            "+",
+            "Lorg/acra/config/RetryPolicy;",
+            ">;",
+            "Ljava/lang/Class<",
+            "+",
+            "Lorg/acra/config/RetryPolicy;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "property"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 34
+    check-cast p3, Ljava/lang/Class;
+
+    check-cast p2, Ljava/lang/Class;
+
+    .line 74
+    iget-object p1, p0, Lorg/acra/config/CoreConfigurationBuilder$special$$inlined$observable$19;->this$0:Lorg/acra/config/CoreConfigurationBuilder;
+
+    # getter for: Lorg/acra/config/CoreConfigurationBuilder;->_defaultsBitField0:I
+    invoke-static {p1}, Lorg/acra/config/CoreConfigurationBuilder;->access$get_defaultsBitField0$p(Lorg/acra/config/CoreConfigurationBuilder;)I
+
+    move-result p2
+
+    const p3, -0x40001
+
+    and-int/2addr p2, p3
+
+    invoke-static {p1, p2}, Lorg/acra/config/CoreConfigurationBuilder;->access$set_defaultsBitField0$p(Lorg/acra/config/CoreConfigurationBuilder;I)V
+
+    return-void
+.end method

@@ -1,0 +1,48 @@
+.class public final synthetic Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/mexa/opgl/OpglGraphics;
+
+.field public final synthetic f$1:F
+
+.field public final synthetic f$2:F
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/mexa/opgl/OpglGraphics;FF)V
+    .registers 4
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$0:Lcom/mexa/opgl/OpglGraphics;
+
+    iput p2, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$1:F
+
+    iput p3, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$2:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 4
+
+    .line 0
+    iget-object v0, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$0:Lcom/mexa/opgl/OpglGraphics;
+
+    iget v1, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$1:F
+
+    iget v2, p0, Lcom/mexa/opgl/OpglGraphics$$ExternalSyntheticLambda80;->f$2:F
+
+    invoke-static {v0, v1, v2}, Lcom/mexa/opgl/OpglGraphics;->$r8$lambda$TH4WMJPXSxIt-y9mbuJF9_6Q49g(Lcom/mexa/opgl/OpglGraphics;FF)V
+
+    return-void
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/float_root" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/float_clip" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.media3.ui.PlayerView android:id="@id/float_player" android:layout_width="fill_parent" android:layout_height="fill_parent" app:resize_mode="fit" app:show_buffering="always" app:surface_type="texture_view" app:use_controller="false" />
+        <com.srizwan.YouTube.ui.GlassControls android:id="@id/float_controls" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="start|center|top" android:id="@id/float_expand" android:padding="8.0dip" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_margin="6.0dip" android:contentDescription="@string/yt_cd_fullscreen" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/float_hint" android:padding="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        <ImageView android:layout_gravity="end|center|top" android:id="@id/float_close" android:padding="8.0dip" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_margin="6.0dip" android:contentDescription="@string/yt_cd_close" />
+    </FrameLayout>
+</FrameLayout>

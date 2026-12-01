@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/srizwan/YouTube/channel/ChannelActivity$$ExternalSyntheticLambda8;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/srizwan/YouTube/channel/ChannelActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/srizwan/YouTube/channel/ChannelActivity;)V
+    .registers 2
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/srizwan/YouTube/channel/ChannelActivity$$ExternalSyntheticLambda8;->f$0:Lcom/srizwan/YouTube/channel/ChannelActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 2
+
+    .line 0
+    iget-object v0, p0, Lcom/srizwan/YouTube/channel/ChannelActivity$$ExternalSyntheticLambda8;->f$0:Lcom/srizwan/YouTube/channel/ChannelActivity;
+
+    invoke-static {v0}, Lcom/srizwan/YouTube/channel/ChannelActivity;->$r8$lambda$AzpNlGa2KVt0dZHkmeh7mTY6uB4(Lcom/srizwan/YouTube/channel/ChannelActivity;)V
+
+    return-void
+.end method

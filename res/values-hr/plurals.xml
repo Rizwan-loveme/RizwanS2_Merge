@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Premotavanje unaprijed za %d sekundi</item>
+        <item quantity="one">Premotavanje unaprijed za %d sekundu</item>
+        <item quantity="few">Premotavanje unaprijed za %d sekunde</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Premotavanje unatrag za %d sekundi</item>
+        <item quantity="one">Premotavanje unatrag za %d sekundu</item>
+        <item quantity="few">Premotavanje unatrag za %d sekunde</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novih obavijesti</item>
+        <item quantity="one">%d nova obavijest</item>
+        <item quantity="few">%d nove obavijesti</item>
+    </plurals>
+    <plurals name="sl_audio_count">
+        <item quantity="other">%d audio snimki</item>
+        <item quantity="one">%d audio snimka</item>
+        <item quantity="few">%d audio snimke</item>
+    </plurals>
+    <plurals name="sl_item_count">
+        <item quantity="other">%d predmeta</item>
+        <item quantity="one">%d predmet</item>
+        <item quantity="few">%d predmeta</item>
+    </plurals>
+    <plurals name="sl_video_count">
+        <item quantity="other">%d videa</item>
+        <item quantity="one">%d video</item>
+        <item quantity="few">%d videa</item>
+    </plurals>
+</resources>

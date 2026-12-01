@@ -1,0 +1,157 @@
+.class public Lorg/mozilla/javascript/ast/Yield;
+.super Lorg/mozilla/javascript/ast/AstNode;
+.source "Yield.java"
+
+
+# instance fields
+.field private value:Lorg/mozilla/javascript/ast/AstNode;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    .line 22
+    invoke-direct {p0}, Lorg/mozilla/javascript/ast/AstNode;-><init>()V
+
+    const/16 v0, 0x4e
+
+    .line 23
+    iput v0, p0, Lorg/mozilla/javascript/ast/Yield;->type:I
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .registers 2
+
+    .line 27
+    invoke-direct {p0, p1}, Lorg/mozilla/javascript/ast/AstNode;-><init>(I)V
+
+    const/16 p1, 0x4e
+
+    .line 28
+    iput p1, p0, Lorg/mozilla/javascript/ast/Yield;->type:I
+
+    return-void
+.end method
+
+.method public constructor <init>(II)V
+    .registers 3
+
+    .line 32
+    invoke-direct {p0, p1, p2}, Lorg/mozilla/javascript/ast/AstNode;-><init>(II)V
+
+    const/16 p1, 0x4e
+
+    .line 33
+    iput p1, p0, Lorg/mozilla/javascript/ast/Yield;->type:I
+
+    return-void
+.end method
+
+.method public constructor <init>(IILorg/mozilla/javascript/ast/AstNode;Z)V
+    .registers 5
+
+    .line 37
+    invoke-direct {p0, p1, p2}, Lorg/mozilla/javascript/ast/AstNode;-><init>(II)V
+
+    if-eqz p4, :cond_8
+
+    const/16 p1, 0xb3
+
+    goto :goto_a
+
+    :cond_8
+    const/16 p1, 0x4e
+
+    .line 38
+    :goto_a
+    iput p1, p0, Lorg/mozilla/javascript/ast/Yield;->type:I
+
+    .line 39
+    invoke-virtual {p0, p3}, Lorg/mozilla/javascript/ast/Yield;->setValue(Lorg/mozilla/javascript/ast/AstNode;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getValue()Lorg/mozilla/javascript/ast/AstNode;
+    .registers 2
+
+    .line 44
+    iget-object v0, p0, Lorg/mozilla/javascript/ast/Yield;->value:Lorg/mozilla/javascript/ast/AstNode;
+
+    return-object v0
+.end method
+
+.method public setValue(Lorg/mozilla/javascript/ast/AstNode;)V
+    .registers 2
+
+    .line 53
+    iput-object p1, p0, Lorg/mozilla/javascript/ast/Yield;->value:Lorg/mozilla/javascript/ast/AstNode;
+
+    if-eqz p1, :cond_7
+
+    .line 54
+    invoke-virtual {p1, p0}, Lorg/mozilla/javascript/ast/AstNode;->setParent(Lorg/mozilla/javascript/ast/AstNode;)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public toSource(I)Ljava/lang/String;
+    .registers 4
+
+    .line 59
+    iget-object p1, p0, Lorg/mozilla/javascript/ast/Yield;->value:Lorg/mozilla/javascript/ast/AstNode;
+
+    if-nez p1, :cond_7
+
+    const-string p1, "yield"
+
+    return-object p1
+
+    :cond_7
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Lorg/mozilla/javascript/ast/AstNode;->toSource(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "yield "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public visit(Lorg/mozilla/javascript/ast/NodeVisitor;)V
+    .registers 3
+
+    .line 65
+    invoke-interface {p1, p0}, Lorg/mozilla/javascript/ast/NodeVisitor;->visit(Lorg/mozilla/javascript/ast/AstNode;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    iget-object v0, p0, Lorg/mozilla/javascript/ast/Yield;->value:Lorg/mozilla/javascript/ast/AstNode;
+
+    if-eqz v0, :cond_d
+
+    .line 66
+    invoke-virtual {v0, p1}, Lorg/mozilla/javascript/ast/AstNode;->visit(Lorg/mozilla/javascript/ast/NodeVisitor;)V
+
+    :cond_d
+    return-void
+.end method

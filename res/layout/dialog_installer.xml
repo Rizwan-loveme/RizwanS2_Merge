@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/installation_progress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:indeterminate="true" style="?android:progressBarStyleHorizontal" />
+    <TextView android:gravity="center" android:id="@id/installation_status" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/loading_info" />
+</LinearLayout>

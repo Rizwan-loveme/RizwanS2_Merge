@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip" android:paddingStart="20.0dip" android:paddingEnd="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="?textColorSecondary" android:gravity="center" android:id="@id/key_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <EditText android:gravity="center" android:id="@id/key_code" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLength="6" android:layout_weight="1.0" android:inputType="numberSigned" android:textDirection="ltr" />
+</LinearLayout>

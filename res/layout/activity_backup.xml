@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="24.0dip" android:paddingEnd="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:id="@id/backup_export" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/pref_export_data" android:drawablePadding="8.0dip" app:drawableStartCompat="@drawable/ic_setting_export" />
+    <Button android:id="@id/backup_import" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/pref_import_data" android:drawablePadding="8.0dip" app:drawableStartCompat="@drawable/ic_setting_import" />
+</LinearLayout>

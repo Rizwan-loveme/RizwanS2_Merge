@@ -1,0 +1,52 @@
+.class public final Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature$Builder;
+.super Lcom/google/protobuf/GeneratedMessageLite$Builder;
+.source "DescriptorProtos.java"
+
+# interfaces
+.implements Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeatureOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/protobuf/GeneratedMessageLite$Builder<",
+        "Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;",
+        "Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature$Builder;",
+        ">;",
+        "Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeatureOrBuilder;"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 2
+
+    .line 26245
+    # getter for: Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;->DEFAULT_INSTANCE:Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;
+    invoke-static {}, Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;->access$53300()Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;-><init>(Lcom/google/protobuf/GeneratedMessageLite;)V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/google/protobuf/DescriptorProtos$1;)V
+    .registers 2
+
+    .line 26238
+    invoke-direct {p0}, Lcom/google/protobuf/DescriptorProtos$FeatureSet$VisibilityFeature$Builder;-><init>()V
+
+    return-void
+.end method
