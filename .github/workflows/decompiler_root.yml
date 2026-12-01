@@ -73,18 +73,25 @@ jobs:
           echo "== dex (শুধু কাজের জন্য, আউটপুটে যাবে না) =="; ls -lh "$W"/raw/classes*.dex
           echo "== lib =="; find "$W/out/lib" -name "*.so" 2>/dev/null | head -50
 
-      - name: dex to smali (package folders kept)
+      - name: dex to smali (apktool style - smali, smali_classes2, ...)
         run: |
           for dex in "$W"/raw/classes*.dex; do
             name=$(basename "$dex" .dex)
-            echo "== $name =="
-            java -jar "$W/baksmali.jar" d "$dex" -o "$W/out" \
+            if [ "$name" = "classes" ]; then
+              dir="smali"
+            else
+              dir="smali_${name}"
+            fi
+            echo "== $name -> $dir =="
+            java -jar "$W/baksmali.jar" d "$dex" -o "$W/out/$dir" \
               || echo "WARN: $name smali হয়নি"
+            echo "   smali ফাইল: $(find "$W/out/$dir" -name '*.smali' | wc -l)"
           done
-          echo "smali ফাইল সংখ্যা:"; find "$W/out" -name '*.smali' | wc -l
 
       - name: Copy into repo root
         run: |
+          # পুরোনো smali ফোল্ডার থাকলে মুছে নতুন বসানো (মিশে যাওয়া ঠেকাতে)
+          rm -rf smali smali_classes*
           cp -r "$W/out/." .
           ls -A "$W/out" > "$W/names.txt"
           echo "== repo root-এ যা যোগ/আপডেট হলো =="; cat "$W/names.txt"
